@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Sri</title>
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(to right, #ff6a88, #ff99ac);
+  text-align: center;
+  font-family: Arial;
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 80px;
+}
+
+img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+.note {
+  margin: 20px auto;
+  width: 80%;
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+/* Falling hearts */
+.heart {
+  position: fixed;
+  font-size: 25px;
+  animation: fall 5s linear forwards;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10vh); }
+  to { transform: translateY(110vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Sri 🎂</h1>
+
+<img src="C:\Users\vinay\Desktop\Birthday\image1.jpg.jpeg">
+<img src="C:\Users\vinay\Desktop\Birthday\image2.jpg.jpeg">
+
+<div class="note">
+Sri, you are a blessing in my life. May your birthday be as special as you are. 💖
+Bangaram, you deserve all the happiness in the world. Stay blessed always, and keep smiling.
+Your kindness and warmth make life so much better. Happy Birthday to someone truly special
+</div>
+
+<script>
+/* Falling hearts animation */
+setInterval(function() {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * window.innerWidth + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 5000);
+}, 500);
+</script>
+
+</body>
+</html>
